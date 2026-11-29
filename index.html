@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Clinic Santipur — Custom PCs, Hardware &amp; Chip-Level Repair</title>
+  <meta name="description" content="Santipur's trusted hardware hub and certified level-4 repair clinic. Prebuilt Gaming PCs, RTX GPUs, AMD/Intel processors, SSD upgrades, and 2-hour doorstep repair across Nadia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-secondary-fixed": "#321200",
+            "outline-variant": "#c2c6d7",
+            "secondary-fixed-dim": "#ffb68b",
+            "surface-bright": "#f8f9ff",
+            "inverse-primary": "#b0c6ff",
+            "on-error": "#ffffff",
+            "outline": "#727786",
+            "error": "#ba1a1a",
+            "on-surface": "#0b1c30",
+            "tertiary-fixed": "#dce1ff",
+            "on-secondary-fixed-variant": "#753400",
+            "on-background": "#0b1c30",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#dce9ff",
+            "on-tertiary-fixed-variant": "#3f465f",
+            "primary-fixed": "#d9e2ff",
+            "secondary": "#994700",
+            "on-primary-fixed-variant": "#00419c",
+            "surface-container-low": "#eff4ff",
+            "surface-tint": "#0057cc",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#e5eeff",
+            "secondary-fixed": "#ffdbc8",
+            "tertiary-fixed-dim": "#bfc5e4",
+            "background": "#f8f9ff",
+            "primary-container": "#0062e3",
+            "inverse-surface": "#213145",
+            "error-container": "#ffdad6",
+            "on-primary-container": "#e5eaff",
+            "primary-fixed-dim": "#b0c6ff",
+            "tertiary-container": "#626984",
+            "on-primary": "#ffffff",
+            "on-surface-variant": "#424654",
+            "tertiary": "#4a516b",
+            "surface-dim": "#cbdbf5",
+            "surface-container-highest": "#d3e4fe",
+            "on-tertiary-fixed": "#141a32",
+            "primary": "#004bb2",
+            "on-primary-fixed": "#001945",
+            "surface-container-lowest": "#ffffff",
+            "surface-variant": "#d3e4fe",
+            "on-secondary-container": "#592600",
+            "inverse-on-surface": "#eaf1ff",
+            "on-error-container": "#93000a",
+            "on-tertiary-container": "#e7eaff",
+            "secondary-container": "#fb7800",
+            "surface": "#f8f9ff"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "2xl": "1rem",
+            "3xl": "1.5rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "margin-tablet": "2rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "gutter-desktop": "1.5rem",
+            "space-md": "1rem",
+            "margin": "1rem",
+            "space-sm": "0.5rem",
+            "margin-desktop": "3rem"
+          },
+          fontFamily: {
+            "price-display": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "label-md": ["Inter", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "sans-serif"],
+            "display-lg-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "display-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Inter", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl-mobile": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"]
+          },
+          fontSize: {
+            "price-display": ["18px", { lineHeight: "22px", fontWeight: "800" }],
+            "label-lg": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+            "label-md": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+            "headline-xl": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+            "display-lg-mobile": ["32px", { lineHeight: "40px", fontWeight: "800" }],
+            "display-lg": ["44px", { lineHeight: "52px", fontWeight: "800" }],
+            "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+            "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+            "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+            "label-sm": ["10px", { lineHeight: "14px", fontWeight: "700" }],
+            "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }],
+            "headline-lg": ["24px", { lineHeight: "32px", fontWeight: "700" }],
+            "headline-xl-mobile": ["24px", { lineHeight: "32px", fontWeight: "700" }],
+            "headline-sm": ["16px", { lineHeight: "24px", fontWeight: "600" }]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-white">
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-primary-container via-secondary-container to-emerald-500 z-[70] w-0 transition-[width] duration-75"></div>
+
+  <!-- Fixed Site Header -->
+  <header id="site-header" class="fixed top-0 left-0 w-full z-50 transition-shadow duration-300 shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <!-- Top Utility Bar -->
+    <div class="bg-inverse-surface text-inverse-on-surface">
+      <div class="w-full px-margin lg:px-margin-desktop py-space-xs flex flex-wrap items-center justify-between gap-2 font-label-md text-label-md">
+        <div class="flex items-center gap-space-lg">
+          <a href="#walkin-section" class="flex items-center gap-space-xs hover:text-secondary-fixed transition-colors">
+            <span class="material-symbols-outlined text-[16px] text-secondary-fixed">location_on</span>
+            <span class="truncate max-w-[260px] sm:max-w-none">37 No. Chunuri Para Street, Santipur, Nadia - 741404 (Opposite of Pradip Hardware)</span>
+          </a>
+          <span class="hidden xl:flex items-center gap-space-xs">
+            <span class="material-symbols-outlined text-[16px] text-secondary-fixed">schedule</span>
+            Mon - Sun: 10:00 AM - 9:00 PM
+          </span>
+        </div>
+        <div class="hidden sm:flex items-center gap-space-lg">
+          <button type="button" data-open-service="home" class="flex items-center gap-space-xs bg-secondary/25 hover:bg-secondary/40 px-space-sm py-0.5 rounded-lg text-secondary-fixed transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-[16px]">home_repair_service</span>
+            Home Service Available
+          </button>
+          <a href="tel:+917865887150" class="flex items-center gap-space-xs hover:text-secondary-fixed transition-colors">
+            <span class="material-symbols-outlined text-[16px] text-secondary-fixed">call</span>
+            Phone &amp; WhatsApp: +91 7865887150
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation & Search Header -->
+    <div class="bg-surface-container-lowest/95 backdrop-blur-xl border-b border-outline-variant/25">
+      <div class="min-h-[76px] py-2 w-full px-margin lg:px-margin-desktop flex flex-wrap lg:flex-nowrap items-center justify-between gap-space-sm lg:gap-space-lg">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-space-md shrink-0 group">
+          <div class="w-10 h-10 rounded-xl bg-primary group-hover:bg-primary-container flex items-center justify-center text-on-primary shadow-sm transition-all duration-300 group-hover:scale-105 group-hover:rotate-3">
+            <span class="material-symbols-outlined text-[24px]">laptop_chromebook</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">COMPUTER CLINIC</span>
+            <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sales, Service &amp; Repair</span>
+          </div>
+        </a>
+
+        <!-- Search Bar -->
+        <form id="header-search-form" class="order-3 lg:order-2 w-full lg:flex-1 lg:max-w-2xl flex items-center">
+          <div class="w-full flex items-center bg-surface-container-low rounded-xl px-space-sm sm:px-space-md py-space-xs gap-space-sm border border-transparent focus-within:border-primary-container/40 focus-within:bg-white focus-within:shadow-sm transition-all">
+            <span class="material-symbols-outlined text-outline hidden sm:inline">category</span>
+            <select id="header-category-select" aria-label="Filter category" class="bg-transparent font-label-md text-label-md text-on-surface focus:outline-none cursor-pointer pr-space-xs max-w-[130px] sm:max-w-none">
+              <option value="all">All Categories</option>
+              <option value="processors">Processors &amp; CPU</option>
+              <option value="gpus">Graphics Cards</option>
+              <option value="motherboards">Motherboards</option>
+              <option value="storage-ram">RAM &amp; Storage</option>
+              <option value="prebuilts">Prebuilt PCs</option>
+              <option value="peripherals">Peripherals</option>
+              <option value="power">Power (SMPS) &amp; Cases</option>
+              <option value="monitors">Monitors</option>
+            </select>
+            <div class="h-5 w-[1px] bg-outline-variant"></div>
+            <span class="material-symbols-outlined text-outline text-[20px]">search</span>
+            <input id="header-search-input" class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="Search processors, GPUs, laptops, repair services..." type="text" autocomplete="off" />
+            <button id="search-clear-btn" type="button" aria-label="Clear search" class="hidden text-outline hover:text-on-surface p-1 rounded-full transition-colors">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+            <button type="submit" class="bg-primary text-on-primary font-label-md text-label-md px-space-md py-1.5 rounded-lg hover:bg-primary-container transition-all active:scale-95 shrink-0">Search</button>
+          </div>
+        </form>
+
+        <!-- Action Buttons -->
+        <div class="order-2 lg:order-3 flex items-center gap-space-xs sm:gap-space-sm shrink-0">
+          <button id="open-wa-modal-btn" type="button" class="hidden xl:flex items-center gap-space-xs bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high px-space-md py-space-sm rounded-xl font-label-md text-label-md transition-all relative active:scale-95">
+            <span class="material-symbols-outlined text-[20px] text-emerald-600">chat</span>
+            WhatsApp Quick Order
+            <span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-white font-label-sm text-label-sm">Fast</span>
+          </button>
+
+          <button id="open-wishlist-btn" type="button" aria-label="Open wishlist" class="relative flex items-center justify-center p-space-sm rounded-xl text-on-surface-variant hover:bg-surface-container-low hover:text-error transition-all active:scale-95">
+            <span class="material-symbols-outlined text-[24px]">favorite</span>
+            <span id="wishlist-count-badge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-error text-white text-[10px] font-bold items-center justify-center">0</span>
+          </button>
+
+          <button id="open-cart-btn" type="button" class="flex items-center gap-space-xs px-space-sm sm:px-space-md py-space-sm rounded-xl bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all active:scale-95">
+            <span class="material-symbols-outlined text-[22px] text-primary" id="header-cart-icon">shopping_cart</span>
+            <div class="flex flex-col text-left">
+              <span id="header-cart-count" class="font-label-sm text-label-sm text-outline">Cart (0)</span>
+              <span id="header-cart-total" class="font-label-md text-label-md text-on-surface">₹0</span>
+            </div>
+          </button>
+
+          <button type="button" data-open-service="clinic" class="hidden sm:flex items-center gap-space-xs bg-secondary-container text-white hover:bg-secondary px-space-md lg:px-space-lg py-space-sm rounded-xl font-label-lg text-label-lg transition-all shadow-sm hover:shadow-md active:scale-95">
+            <span class="material-symbols-outlined text-[20px]">build</span>
+            <span class="hidden md:inline">Book Repair Service</span>
+            <span class="md:hidden">Repair</span>
+          </button>
+
+          <button id="open-pc-builder-btn" type="button" title="Custom PC Builder" class="w-9 h-9 rounded-full bg-primary/10 hover:bg-primary hover:text-white text-primary flex items-center justify-center transition-all border border-primary/20 shrink-0 active:scale-95">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Navigation Ribbon -->
+    <div class="bg-surface-container-low border-b border-outline-variant/20">
+      <div class="w-full px-margin lg:px-margin-desktop">
+        <nav id="main-nav" class="flex items-center gap-space-xs sm:gap-space-sm py-2 overflow-x-auto no-scrollbar">
+          <a aria-current="page" class="nav-pill px-space-md py-1.5 whitespace-nowrap transition-all bg-primary-container text-white font-bold rounded-lg text-label-md" data-nav="all" href="#featured-products">All Products</a>
+          <a class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg" data-nav="prebuilts" href="#featured-products">Prebuilt Gaming PCs</a>
+          <a class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg" data-nav="components" href="#featured-products">Components (CPU, Mobo, RAM, GPU)</a>
+          <a class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg" data-nav="peripherals" href="#featured-products">Peripherals &amp; Accessories</a>
+          <a class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg" data-nav="service" href="#service-section">Repair &amp; Upgrade Services</a>
+          <a class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg" data-nav="home-support" href="#service-section">Home Support</a>
+          <button type="button" id="nav-pc-builder-btn" class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg flex items-center gap-1">
+            <span class="material-symbols-outlined text-[16px] text-secondary-container">tune</span> Custom PC Builder
+          </button>
+          <a class="nav-pill px-space-md py-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label-md text-label-md whitespace-nowrap transition-all rounded-lg" data-nav="contact" href="#walkin-section">Contact Us</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="w-full pt-[208px] lg:pt-[164px] bg-surface min-h-screen">
+    <div class="flex flex-col w-full">
+      <!-- Top Deal Announcement Marquee -->
+      <section class="w-full bg-inverse-surface text-inverse-on-surface py-2 px-margin lg:px-margin-desktop overflow-hidden">
+        <div class="flex items-center justify-between gap-space-md text-label-md">
+          <div class="flex items-center gap-space-sm font-label-md min-w-0">
+            <span class="relative flex h-2.5 w-2.5 shrink-0">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary-container"></span>
+            </span>
+            <span class="font-bold text-secondary-fixed shrink-0">SANTIPUR HARDWARE FLASH SALE:</span>
+            <div class="overflow-hidden whitespace-nowrap">
+              <span class="marquee-track inline-block text-surface-container-high">
+                Instant ₹500 off on custom gaming PC builds + Free assembly &amp; thermal tuning at our Chunuri Para clinic! &nbsp;&bull;&nbsp; Free NVMe OS Migration in 45 mins! &nbsp;&bull;&nbsp; 2-Hour Doorstep Tech Support across Santipur, Phulia &amp; Ranaghat!
+              </span>
+            </div>
+          </div>
+          <div class="hidden sm:flex items-center gap-space-md shrink-0">
+            <button type="button" data-open-service="home" class="text-on-secondary-fixed-variant bg-secondary-fixed hover:bg-secondary-fixed-dim px-2 py-0.5 rounded-lg text-label-sm uppercase tracking-wider font-bold transition-colors">Doorstep Pickup Available</button>
+            <a class="hover:text-white transition-colors flex items-center gap-1 font-label-md text-secondary-fixed" href="tel:+917865887150">
+              <span class="material-symbols-outlined text-[16px]">support_agent</span> 7865887150
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Hero Showcase & Deal Grid Mosaic -->
+      <section class="w-full px-margin lg:px-margin-desktop py-space-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop">
+          <!-- Main Promotional Hero (8 cols) -->
+          <div class="hero-card hero-gradient-shift lg:col-span-8 bg-gradient-to-br from-inverse-surface via-primary to-inverse-surface text-on-primary rounded-2xl p-space-lg lg:p-space-xl relative overflow-hidden flex flex-col justify-between shadow-xl min-h-[440px]">
+            <div class="hero-scanline pointer-events-none"></div>
+            <div class="hero-glow absolute -right-16 -bottom-16 w-96 h-96 bg-primary-container/35 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="hero-glow-secondary absolute -left-16 -top-16 w-72 h-72 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="hero-chip-float absolute right-2 top-0 w-72 sm:w-80 h-full opacity-20 pointer-events-none flex items-center justify-center">
+              <span class="material-symbols-outlined text-[240px] sm:text-[260px] text-white">memory</span>
+            </div>
+            <span class="hero-orbit-icon material-symbols-outlined absolute right-14 top-10 text-[42px] text-secondary-fixed/30 pointer-events-none">developer_board</span>
+            <span class="hero-orbit-icon-slow material-symbols-outlined absolute right-48 bottom-24 text-[34px] text-white/20 pointer-events-none">speed</span>
+
+            <div class="relative z-10">
+              <div class="hero-stagger inline-flex items-center gap-space-xs bg-secondary-container text-white px-space-md py-1 rounded-full text-label-sm font-bold uppercase tracking-wider mb-space-md shadow-sm badge-glow" style="--stagger: 0">
+                <span class="material-symbols-outlined text-[16px] animate-pulse">bolt</span> Santipur's Premier Tech Station
+              </div>
+              <h1 class="hero-stagger font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-white max-w-xl leading-tight" style="--stagger: 1">
+                Next-Gen Custom Rigs &amp; Chip-Level Diagnostics
+              </h1>
+              <p class="hero-stagger font-body-lg text-body-lg text-surface-container-high max-w-lg mt-space-sm" style="--stagger: 2">
+                Unbeatable prices on GeForce RTX, AMD Ryzen processors, &amp; original parts. On-site motherboard repair across Santipur &amp; Nadia.
+              </p>
+            </div>
+
+            <div class="hero-stagger relative z-10 pt-space-lg flex flex-wrap items-center gap-space-md" style="--stagger: 3">
+              <a class="btn-shine bg-secondary-container text-white hover:bg-secondary px-space-lg py-3 rounded-xl font-label-lg text-label-lg flex items-center gap-space-xs shadow-md transition-all active:scale-95" href="#featured-products">
+                <span class="material-symbols-outlined text-[20px]">shopping_bag</span> Explore Products
+              </a>
+              <button type="button" data-open-service="clinic" class="bg-surface-container-lowest/15 hover:bg-surface-container-lowest/25 backdrop-blur-md text-white px-space-lg py-3 rounded-xl font-label-lg text-label-lg flex items-center gap-space-xs transition-all active:scale-95">
+                <span class="material-symbols-outlined text-[20px]">build_circle</span> Book Repair Clinic
+              </button>
+              <a class="bg-surface-container-lowest text-primary hover:bg-surface-container-high px-space-md py-3 rounded-xl font-label-lg text-label-lg flex items-center gap-space-xs transition-all shadow-sm active:scale-95" href="https://wa.me/917865887150?text=Hello%20Computer%20Clinic,%20I%20want%20to%20inquire%20about%20PC%20components%20and%20repair" target="_blank" rel="noopener">
+                <span class="material-symbols-outlined text-[20px] text-green-600">chat</span> WhatsApp Quote
+              </a>
+            </div>
+
+            <!-- Metric Badges -->
+            <div class="hero-stagger relative z-10 mt-space-lg pt-space-md grid grid-cols-3 gap-space-md bg-surface-container-lowest/10 backdrop-blur-sm rounded-xl p-space-sm text-center border border-white/10" style="--stagger: 4">
+              <div>
+                <span class="font-price-display text-price-display text-white block" data-count-to="10000" data-count-suffix="+">10,000+</span>
+                <span class="font-body-sm text-body-sm text-surface-container-high">Devices Repaired</span>
+              </div>
+              <div>
+                <span class="font-price-display text-price-display text-secondary-fixed block">100% Genuine</span>
+                <span class="font-body-sm text-body-sm text-surface-container-high">Direct Brand Warranty</span>
+              </div>
+              <div>
+                <span class="font-price-display text-price-display text-white block">2 Hours</span>
+                <span class="font-body-sm text-body-sm text-surface-container-high">Nadia Home Visit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Stacked Promo Banners (4 cols) -->
+          <div class="lg:col-span-4 flex flex-col gap-space-md justify-between">
+            <!-- Banner 1: Prebuilts & RTX -->
+            <button type="button" data-filter-jump="prebuilts" class="reveal-card text-left bg-surface-container-lowest rounded-2xl p-space-md shadow-sm hover:shadow-lg border border-outline-variant/25 hover:border-primary-container/30 transition-all relative overflow-hidden flex flex-col justify-between h-full group cursor-pointer">
+              <div class="flex items-start justify-between w-full">
+                <span class="bg-error text-on-error font-label-sm text-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider font-bold">Hot Deal</span>
+                <span class="font-price-display text-price-display text-primary">₹44,999<span class="font-body-sm text-body-sm text-outline font-normal"> starting</span></span>
+              </div>
+              <div class="my-space-sm">
+                <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Winter Prebuilt Gaming PCs</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Configured for 1080p / 1440p High-FPS gaming. Tested with 3-year local warranty.</p>
+              </div>
+              <div class="flex items-center justify-between pt-space-xs w-full">
+                <span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1">Pre-tested Rigs <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span></span>
+                <span class="material-symbols-outlined text-outline-variant text-[44px] group-hover:text-primary/40 transition-colors">desktop_windows</span>
+              </div>
+            </button>
+
+            <!-- Banner 2: High Speed Storage & Upgrades -->
+            <button type="button" data-filter-jump="storage-ram" class="reveal-card text-left bg-surface-container-low rounded-2xl p-space-md shadow-sm hover:shadow-lg border border-outline-variant/25 hover:border-primary-container/30 transition-all relative overflow-hidden flex flex-col justify-between h-full group cursor-pointer">
+              <div class="flex items-start justify-between w-full">
+                <span class="bg-primary text-on-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full uppercase tracking-wider font-bold">Instant Upgrade</span>
+                <span class="font-price-display text-price-display text-secondary">From ₹1,199</span>
+              </div>
+              <div class="my-space-sm">
+                <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">NVMe SSDs &amp; Gaming RAM</h3>
+                <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Free cloning &amp; OS migration within 45 mins at Santipur Store.</p>
+              </div>
+              <div class="flex items-center justify-between pt-space-xs w-full">
+                <span class="font-label-md text-label-md text-primary font-bold flex items-center gap-1">Fast Speeds <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span></span>
+                <span class="material-symbols-outlined text-outline-variant text-[44px] group-hover:text-secondary/40 transition-colors">speed</span>
+              </div>
+            </button>
+
+            <!-- Banner 3: Emergency Support -->
+            <div class="reveal-card bg-secondary-fixed text-on-secondary-fixed rounded-2xl p-space-md shadow-sm hover:shadow-md transition-all flex items-center justify-between border border-secondary-fixed-dim">
+              <div class="flex flex-col">
+                <span class="font-label-sm text-label-sm uppercase tracking-wider font-bold text-on-secondary-fixed-variant">Santipur Doorstep</span>
+                <h4 class="font-headline-sm text-headline-sm font-bold">Emergency Tech Support</h4>
+                <span class="font-body-sm text-body-sm">Technician at your door in 2 hrs</span>
+              </div>
+              <a class="relative w-11 h-11 rounded-xl bg-secondary hover:bg-on-secondary-fixed-variant text-white flex items-center justify-center shadow hover:scale-110 transition-all active:scale-95 pulse-ring" href="tel:+917865887150" aria-label="Call Emergency Tech Support">
+                <span class="material-symbols-outlined text-[20px]">call</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Shop By Category -->
+      <section class="w-full px-margin lg:px-margin-desktop py-space-lg">
+        <div class="flex items-center justify-between mb-space-md">
+          <div>
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Store Catalog</span>
+            <h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface">Shop By Category</h2>
+          </div>
+          <button type="button" id="view-all-products-btn" class="font-label-lg text-label-lg text-primary hover:text-primary-container flex items-center gap-1 transition-colors group">
+            <span id="view-all-label">View Full Catalog</span>
+            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+          </button>
+        </div>
+
+        <!-- Category Pill Grid -->
+        <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-9 gap-space-sm">
+          <button type="button" data-category-card="processors" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">memory</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">Processors</span>
+            <span class="font-body-sm text-body-sm text-outline">Intel &amp; AMD</span>
+          </button>
+
+          <button type="button" data-category-card="motherboards" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">developer_board</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">Motherboards</span>
+            <span class="font-body-sm text-body-sm text-outline">B760, X670, B650</span>
+          </button>
+
+          <button type="button" data-category-card="gpus" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">videogame_asset</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">Graphics Cards</span>
+            <span class="font-body-sm text-body-sm text-outline">RTX &amp; Radeon</span>
+          </button>
+
+          <button type="button" data-category-card="storage-ram" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">storage</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">RAM &amp; SSD</span>
+            <span class="font-body-sm text-body-sm text-outline">DDR4, DDR5, NVMe</span>
+          </button>
+
+          <button type="button" data-category-card="power" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">power</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">Power (SMPS)</span>
+            <span class="font-body-sm text-body-sm text-outline">Bronze &amp; Gold</span>
+          </button>
+
+          <button type="button" data-category-card="power" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">door_sliding</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">PC Cabinets</span>
+            <span class="font-body-sm text-body-sm text-outline">ARGB &amp; Mesh</span>
+          </button>
+
+          <button type="button" data-category-card="monitors" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">desktop_mac</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">Monitors</span>
+            <span class="font-body-sm text-body-sm text-outline">144Hz &amp; 4K IPS</span>
+          </button>
+
+          <button type="button" data-category-card="peripherals" class="category-card reveal-card bg-surface-container-lowest hover:bg-surface-container-high rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md border border-outline-variant/20 transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-low group-hover:bg-primary-container text-primary group-hover:text-white flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">keyboard</span>
+            </div>
+            <span class="font-label-md text-label-md text-on-surface font-semibold">Peripherals</span>
+            <span class="font-body-sm text-body-sm text-outline">Keyboard &amp; Mouse</span>
+          </button>
+
+          <button type="button" data-open-service="clinic" class="category-card reveal-card bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary hover:text-white rounded-xl p-space-sm flex flex-col items-center justify-center text-center shadow-sm transition-all group cursor-pointer">
+            <div class="w-12 h-12 rounded-xl bg-white/60 text-secondary group-hover:bg-white group-hover:text-secondary flex items-center justify-center mb-space-xs transition-all group-hover:-translate-y-1">
+              <span class="material-symbols-outlined text-[24px]">home_repair_service</span>
+            </div>
+            <span class="font-label-md text-label-md font-bold">Clinic Service</span>
+            <span class="font-body-sm text-body-sm">Diagnostic Lab</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 3: Featured Products Matrix (Dynamic & Filterable) -->
+      <section class="w-full px-margin lg:px-margin-desktop py-space-md" id="featured-products">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+          <div>
+            <div class="flex items-center gap-space-xs">
+              <span class="material-symbols-outlined text-secondary text-[22px]">verified</span>
+              <span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Handpicked for Santipur Builders</span>
+            </div>
+            <div class="flex flex-wrap items-baseline gap-3">
+              <h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface">Featured Hardware &amp; Upgrades</h2>
+              <span id="active-filter-summary" class="font-label-md text-label-md text-primary bg-primary/10 px-2.5 py-0.5 rounded-full hidden"></span>
+            </div>
+          </div>
+
+          <!-- Quick Filter Buttons & Sort -->
+          <div class="flex flex-wrap items-center gap-space-xs">
+            <div class="flex items-center gap-space-xs overflow-x-auto pb-1 no-scrollbar" id="filter-bar">
+              <button type="button" data-filter="all" class="filter-tab bg-primary text-on-primary px-space-md py-1.5 rounded-lg font-label-md text-label-md shadow-sm whitespace-nowrap transition-all">All Best Deals</button>
+              <button type="button" data-filter="processors" class="filter-tab bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high px-space-md py-1.5 rounded-lg font-label-md text-label-md whitespace-nowrap transition-all">Processors</button>
+              <button type="button" data-filter="gpus" class="filter-tab bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high px-space-md py-1.5 rounded-lg font-label-md text-label-md whitespace-nowrap transition-all">GPUs</button>
+              <button type="button" data-filter="storage-ram" class="filter-tab bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high px-space-md py-1.5 rounded-lg font-label-md text-label-md whitespace-nowrap transition-all">Storage &amp; RAM</button>
+              <button type="button" data-filter="prebuilts" class="filter-tab bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high px-space-md py-1.5 rounded-lg font-label-md text-label-md whitespace-nowrap transition-all">Prebuilts</button>
+              <button type="button" data-filter="peripherals" class="filter-tab bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high px-space-md py-1.5 rounded-lg font-label-md text-label-md whitespace-nowrap transition-all">Peripherals</button>
+            </div>
+            <select id="product-sort-select" aria-label="Sort products" class="bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-label-md text-label-md px-2.5 py-1.5 rounded-lg focus:outline-none focus:border-primary cursor-pointer">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount">Biggest Savings</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop"></div>
+
+        <!-- Empty Search State -->
+        <div id="product-empty-state" class="hidden bg-surface-container-lowest rounded-2xl p-space-xl text-center border border-outline-variant/30 shadow-sm my-space-md">
+          <span class="material-symbols-outlined text-[56px] text-outline/50 mb-2">search_off</span>
+          <h3 class="font-headline-md text-headline-md text-on-surface">No matching hardware found</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant mt-1">Try another keyword or clear your active filter. Need a specific part in Santipur? Ask us directly on WhatsApp!</p>
+          <div class="flex flex-wrap justify-center gap-3 mt-space-md">
+            <button type="button" id="reset-filters-btn" class="bg-primary text-on-primary px-space-lg py-2 rounded-xl font-label-md text-label-md hover:bg-primary-container transition-all">Show All Products</button>
+            <a href="https://wa.me/917865887150?text=Hello%20Computer%20Clinic,%20I%20am%20looking%20for%20a%20PC%20part%20availability%20check" target="_blank" rel="noopener" class="bg-emerald-600 text-white px-space-lg py-2 rounded-xl font-label-md text-label-md hover:bg-emerald-700 transition-all flex items-center gap-1">
+              <span class="material-symbols-outlined text-[18px]">chat</span> Request Part on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Computer Clinic Dedicated Service Banner & Diagnostics Booking -->
+      <section class="w-full px-margin lg:px-margin-desktop py-space-xl" id="service-section">
+        <div class="bg-gradient-to-br from-surface-container-lowest to-surface-container-low rounded-3xl p-space-lg lg:p-space-xl shadow-lg border border-outline-variant/25 relative overflow-hidden">
+          <div class="flex flex-col lg:flex-row gap-gutter-desktop items-center">
+            <!-- Left clinic explanation -->
+            <div class="w-full lg:w-7/12 flex flex-col gap-space-md">
+              <div class="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-space-md py-1 rounded-full font-label-md text-label-md font-bold w-fit">
+                <span class="material-symbols-outlined text-[18px]">build</span>
+                Certified Level-4 Motherboard Lab in Nadia
+              </div>
+              <h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface leading-tight">
+                Facing PC Lag, Blue Screen (BSOD), or Dead Display?
+              </h2>
+              <p class="font-body-lg text-body-lg text-on-surface-variant">
+                Don't risk uncertified technicians. At <span class="font-bold text-primary">Computer Clinic Santipur</span>, we deliver cleanroom diagnosis, SMD chip re-soldering, and lightning-fast OS/RAM tune-ups right in town or at your doorstep.
+              </p>
+
+              <!-- 4 Feature cards (clickable to pre-fill booking form!) -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mt-space-sm">
+                <button type="button" data-preset-service="Laptop" data-preset-issue="Broken Laptop Screen or Hinge Issue" class="reveal-card text-left bg-surface-container-lowest hover:bg-white p-space-md rounded-xl shadow-sm hover:shadow-md border border-outline-variant/20 hover:border-primary/30 flex items-start gap-space-sm transition-all cursor-pointer group">
+                  <span class="material-symbols-outlined text-primary text-[28px] mt-0.5 group-hover:scale-110 transition-transform">laptop_mac</span>
+                  <div>
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors">Laptop &amp; Mac Repair</h4>
+                    <p class="font-body-sm text-body-sm text-outline">Screen swap, hinge repair, keyboard &amp; battery replacements.</p>
+                  </div>
+                </button>
+                <button type="button" data-preset-service="Desktop PC" data-preset-issue="No Display / Blue Screen Error (BSOD)" class="reveal-card text-left bg-surface-container-lowest hover:bg-white p-space-md rounded-xl shadow-sm hover:shadow-md border border-outline-variant/20 hover:border-secondary/30 flex items-start gap-space-sm transition-all cursor-pointer group">
+                  <span class="material-symbols-outlined text-secondary text-[28px] mt-0.5 group-hover:scale-110 transition-transform">developer_board</span>
+                  <div>
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-secondary transition-colors">Chip-Level Repair</h4>
+                    <p class="font-body-sm text-body-sm text-outline">Motherboard short circuits, GPU reballing, BIOS reprogramming.</p>
+                  </div>
+                </button>
+                <button type="button" data-preset-service="Laptop" data-preset-issue="SSD Upgrade &amp; Data Migration" class="reveal-card text-left bg-surface-container-lowest hover:bg-white p-space-md rounded-xl shadow-sm hover:shadow-md border border-outline-variant/20 hover:border-primary/30 flex items-start gap-space-sm transition-all cursor-pointer group">
+                  <span class="material-symbols-outlined text-primary text-[28px] mt-0.5 group-hover:scale-110 transition-transform">speed</span>
+                  <div>
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors">Instant SSD/RAM Boost</h4>
+                    <p class="font-body-sm text-body-sm text-outline">Turn sluggish 5-year-old PCs into 10-second fast machines.</p>
+                  </div>
+                </button>
+                <button type="button" data-preset-service="Desktop PC" data-preset-visit="Doorstep Home Visit" class="reveal-card text-left bg-surface-container-lowest hover:bg-white p-space-md rounded-xl shadow-sm hover:shadow-md border border-outline-variant/20 hover:border-secondary/30 flex items-start gap-space-sm transition-all cursor-pointer group">
+                  <span class="material-symbols-outlined text-secondary text-[28px] mt-0.5 group-hover:scale-110 transition-transform">home_repair_service</span>
+                  <div>
+                    <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-secondary transition-colors">Doorstep Home Visit</h4>
+                    <p class="font-body-sm text-body-sm text-outline">Santipur, Ranaghat, Phulia, and surrounding Nadia locations.</p>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Interactive Quick Booking Card -->
+            <div class="w-full lg:w-5/12 bg-surface-container-lowest p-space-lg rounded-2xl shadow-md border border-outline-variant/25">
+              <div class="flex items-center justify-between pb-space-sm mb-space-sm border-b border-outline-variant/20">
+                <div>
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Book Clinic Service</h3>
+                  <p class="font-body-sm text-body-sm text-outline">Get instant technician quote &amp; time slot</p>
+                </div>
+                <span class="bg-secondary-fixed text-on-secondary-fixed text-label-sm font-bold px-2.5 py-1 rounded-md">Quick Slot</span>
+              </div>
+
+              <form id="repair-booking-form" class="flex flex-col gap-space-sm">
+                <div>
+                  <label class="block font-label-sm text-label-sm text-on-surface mb-1">Select Device Type</label>
+                  <div class="grid grid-cols-3 gap-space-xs text-center font-label-md text-label-md" id="device-type-group">
+                    <button class="device-btn bg-primary text-white py-2 rounded-lg font-bold transition-all shadow-sm" data-device="Laptop" type="button">Laptop</button>
+                    <button class="device-btn bg-surface-container text-on-surface-variant hover:bg-surface-container-high py-2 rounded-lg transition-all" data-device="Desktop PC" type="button">Desktop PC</button>
+                    <button class="device-btn bg-surface-container text-on-surface-variant hover:bg-surface-container-high py-2 rounded-lg transition-all" data-device="Printer/Other" type="button">Printer/Other</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block font-label-sm text-label-sm text-on-surface mb-1">Service Mode</label>
+                  <div class="grid grid-cols-2 gap-space-xs text-center font-label-md text-label-md" id="visit-mode-group">
+                    <button class="visit-btn bg-primary/10 text-primary border border-primary/30 py-1.5 rounded-lg font-semibold transition-all" data-visit="Clinic Walk-in" type="button">Walk-in (Chunuri Para)</button>
+                    <button class="visit-btn bg-surface-container text-on-surface-variant hover:bg-surface-container-high border border-transparent py-1.5 rounded-lg transition-all" data-visit="Doorstep Home Visit" type="button">Doorstep Home Visit</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="booking-issue" class="block font-label-sm text-label-sm text-on-surface mb-1">Issue Description</label>
+                  <select id="booking-issue" class="w-full bg-surface-container-low rounded-xl px-space-md py-2.5 font-body-sm text-body-sm text-on-surface border border-transparent focus:border-primary-container/40 focus:outline-none">
+                    <option value="No Display / Blue Screen Error (BSOD)">No Display / Blue Screen Error (BSOD)</option>
+                    <option value="Extremely Slow / Windows Not Booting">Extremely Slow / Windows Not Booting</option>
+                    <option value="Liquid Damage / Laptop Not Turning On">Liquid Damage / Laptop Not Turning On</option>
+                    <option value="Broken Laptop Screen or Hinge Issue">Broken Laptop Screen or Hinge Issue</option>
+                    <option value="Overheating / Deep Thermal Cleaning">Overheating / Deep Thermal Cleaning</option>
+                    <option value="SSD Upgrade &amp; Data Migration">SSD Upgrade &amp; Data Migration</option>
+                  </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs">
+                  <div>
+                    <label for="booking-name" class="block font-label-sm text-label-sm text-on-surface mb-1">Your Name</label>
+                    <input id="booking-name" class="w-full bg-surface-container-low rounded-xl px-space-md py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-outline border border-transparent focus:border-primary-container/40 focus:outline-none" placeholder="e.g. Subhajit / Rahul" type="text" required />
+                  </div>
+                  <div>
+                    <label for="booking-phone" class="block font-label-sm text-label-sm text-on-surface mb-1">Mobile / WhatsApp</label>
+                    <input id="booking-phone" class="w-full bg-surface-container-low rounded-xl px-space-md py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-outline border border-transparent focus:border-primary-container/40 focus:outline-none" placeholder="+91 98765 43210" required type="tel" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="booking-notes" class="block font-label-sm text-label-sm text-on-surface mb-1">Custom Message / Pickup Area (Optional)</label>
+                  <input id="booking-notes" class="w-full bg-surface-container-low rounded-xl px-space-md py-2.5 font-body-sm text-body-sm text-on-surface placeholder:text-outline border border-transparent focus:border-primary-container/40 focus:outline-none" placeholder="e.g. Near Station Road, laptop not charging..." type="text" />
+                </div>
+
+                <div class="pt-space-xs flex flex-col gap-space-xs">
+                  <button class="btn-shine w-full bg-[#25D366] hover:bg-[#1ebe5d] text-white py-3 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 transition-all shadow-md hover:shadow-lg active:scale-[0.99]" type="submit">
+                    <span class="material-symbols-outlined text-[20px]">chat</span> Book &amp; Send Message on WhatsApp
+                  </button>
+                  <a id="booking-wa-link" class="w-full bg-surface-container-high hover:bg-surface-container text-on-surface py-2.5 rounded-xl font-label-md text-label-md flex items-center justify-center gap-space-xs transition-colors" href="https://wa.me/917865887150?text=Hi%20Computer%20Clinic,%20I%20need%20urgent%20PC%20repair%20assistance" target="_blank" rel="noopener">
+                    <span class="material-symbols-outlined text-[18px] text-green-600">support_agent</span> Quick Chat (+91 7865887150)
+                  </a>
+                </div>
+              </form>
+
+              <!-- Booking Confirmation Ticket (Shown on Submit) -->
+              <div id="booking-confirmation" class="hidden mt-space-sm bg-emerald-50 border border-emerald-200 rounded-xl p-space-md animate-pop">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="flex items-center gap-2 text-emerald-800 font-bold font-label-lg">
+                    <span class="material-symbols-outlined text-emerald-600">check_circle</span>
+                    Booking Confirmed!
+                  </div>
+                  <span id="booking-ticket-id" class="font-label-sm bg-emerald-600 text-white px-2 py-0.5 rounded-md"></span>
+                </div>
+                <p id="booking-summary-text" class="font-body-sm text-emerald-900 mt-1.5"></p>
+                <div class="flex flex-wrap gap-2 mt-3">
+                  <a id="booking-confirm-wa" href="#" target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 rounded-lg font-label-sm flex items-center gap-1 transition-colors">
+                    <span class="material-symbols-outlined text-[15px]">chat</span> Send Ticket on WhatsApp
+                  </a>
+                  <button type="button" id="new-booking-btn" class="bg-white border border-emerald-300 text-emerald-800 hover:bg-emerald-100 px-3 py-1.5 rounded-lg font-label-sm transition-colors">
+                    Book Another
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Why Choose Computer Clinic Santipur -->
+      <section class="w-full px-margin lg:px-margin-desktop py-space-md">
+        <div class="text-center max-w-2xl mx-auto mb-space-lg">
+          <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Trust &amp; Transparency</span>
+          <h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface mt-1">Why Nadia Chooses Computer Clinic</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+            Over 8 years serving Santipur, Ranaghat, and nearby regions with 100% genuine hardware, no-hidden-cost diagnostics, and same-day support.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+          <div class="reveal-card bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md border border-outline-variant/20 transition-all flex flex-col items-center text-center group">
+            <div class="w-14 h-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[32px]">verified_user</span>
+            </div>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">100% Original Parts</h3>
+            <p class="font-body-sm text-body-sm text-outline mt-space-xs">Direct brand seal components with valid GST invoices and official brand RMA warranty.</p>
+          </div>
+          <div class="reveal-card bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md border border-outline-variant/20 transition-all flex flex-col items-center text-center group">
+            <div class="w-14 h-14 rounded-2xl bg-secondary/10 text-secondary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[32px]">handyman</span>
+            </div>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Free Diagnostic Quote</h3>
+            <p class="font-body-sm text-body-sm text-outline mt-space-xs">No surprise fees. We assess your system, estimate the exact repair cost, and proceed only with your OK.</p>
+          </div>
+          <div class="reveal-card bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md border border-outline-variant/20 transition-all flex flex-col items-center text-center group">
+            <div class="w-14 h-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[32px]">local_shipping</span>
+            </div>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Santipur Home Visit</h3>
+            <p class="font-body-sm text-body-sm text-outline mt-space-xs">Cannot visit the store? Our on-site tech will inspect and pick up your device safely from home.</p>
+          </div>
+          <div class="reveal-card bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm hover:shadow-md border border-outline-variant/20 transition-all flex flex-col items-center text-center group">
+            <div class="w-14 h-14 rounded-2xl bg-secondary/10 text-secondary flex items-center justify-center mb-space-md group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[32px]">support_agent</span>
+            </div>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">WhatsApp Direct Care</h3>
+            <p class="font-body-sm text-body-sm text-outline mt-space-xs">Quick quotes, component availability checks, and status tracking via direct WhatsApp messaging.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Santipur Store Walk-in Location & Hours Card -->
+      <section id="walkin-section" class="w-full px-margin lg:px-margin-desktop py-space-xl">
+        <div class="reveal-card bg-surface-container-high rounded-3xl p-space-lg lg:p-space-xl flex flex-col lg:flex-row items-center justify-between gap-gutter-desktop border border-outline-variant/25">
+          <div class="flex flex-col gap-space-sm max-w-xl">
+            <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Visit Our Walk-in Clinic</span>
+            <h3 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface">Experience Hands-on Hardware in Santipur</h3>
+            <p class="font-body-lg text-body-lg text-on-surface-variant">
+              Located right at <strong>37 No. Chunuri Para Street</strong> (opposite Pradip Hardware). Check live demo gaming rigs, test mechanical keyboards, and consult directly with our master technicians.
+            </p>
+            <div class="flex flex-wrap items-center gap-space-md pt-space-xs font-body-sm text-body-sm">
+              <div class="flex items-center gap-1 text-on-surface">
+                <span class="material-symbols-outlined text-secondary">schedule</span> <strong>Mon - Sun:</strong> 10:00 AM – 9:00 PM
+              </div>
+              <div class="flex items-center gap-1 text-on-surface">
+                <span class="material-symbols-outlined text-primary">pin_drop</span> Santipur, Nadia - 741404
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-space-sm w-full lg:w-auto shrink-0">
+            <a class="btn-shine bg-[#25D366] hover:bg-[#1ebe5d] text-white px-space-lg py-3.5 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md transition-all active:scale-95" href="https://wa.me/917865887150?text=Hello%20Computer%20Clinic%20Santipur,%20I%20want%20to%20visit%20or%20inquire%20about%20hardware%20and%20repair." target="_blank" rel="noopener">
+              <span class="material-symbols-outlined text-[20px]">chat</span> WhatsApp Store
+            </a>
+            <a class="bg-primary hover:bg-primary-container text-on-primary px-space-lg py-3.5 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-xs shadow-md transition-all active:scale-95" href="tel:+917865887150">
+              <span class="material-symbols-outlined text-[20px]">call</span> Call: 7865887150
+            </a>
+            <a class="bg-surface-container-lowest hover:bg-surface-container text-on-surface px-space-lg py-3.5 rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-xs transition-colors active:scale-95" href="https://maps.google.com/?q=Chunuri+Para+Street+Santipur+Nadia+741404" target="_blank" rel="noopener">
+              <span class="material-symbols-outlined text-[20px] text-secondary">directions</span> Open in Maps
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-surface-container-low text-on-surface-variant pt-space-xl pb-space-lg border-t border-outline-variant/25">
+    <div class="w-full px-margin lg:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop mb-space-xl">
+      <div class="flex flex-col gap-space-md">
+        <div class="flex items-center gap-space-sm">
+          <div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-on-primary">
+            <span class="material-symbols-outlined text-[20px]">laptop_chromebook</span>
+          </div>
+          <span class="font-headline-sm text-headline-sm text-primary font-bold">COMPUTER CLINIC</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant">Santipur's trusted hardware hub and authorized repair clinic. Expert diagnostic services, custom high-performance gaming rigs, enterprise networking, and genuine components backed by fast doorstep support across Nadia.</p>
+        <a class="inline-flex items-center gap-space-xs text-secondary font-label-md text-label-md hover:underline" href="https://wa.me/917865887150?text=Hello%20Computer%20Clinic,%20I%20need%20diagnostics%20support" target="_blank" rel="noopener">
+          <span class="material-symbols-outlined text-[18px]">chat</span>Direct WhatsApp Diagnostics Support
+        </a>
+      </div>
+
+      <div class="flex flex-col gap-space-md">
+        <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Quick Navigation</h4>
+        <ul class="flex flex-col gap-space-xs font-body-md text-body-md">
+          <li><button type="button" id="footer-pc-builder-btn" class="hover:text-primary transition-colors text-left">Custom PC Configurator</button></li>
+          <li><button type="button" data-preset-service="Laptop" data-preset-issue="Liquid Damage / Laptop Not Turning On" class="hover:text-primary transition-colors text-left">Laptop Motherboard Repair</button></li>
+          <li><button type="button" data-preset-service="Desktop PC" data-preset-issue="No Display / Blue Screen Error (BSOD)" class="hover:text-primary transition-colors text-left">GPU Diagnostic &amp; Reballing</button></li>
+          <li><a class="hover:text-primary transition-colors" href="#featured-products">Original Spare Parts Catalog</a></li>
+          <li><button type="button" data-preset-service="Desktop PC" data-preset-visit="Doorstep Home Visit" class="hover:text-primary transition-colors text-left">Home Service Booking Santipur</button></li>
+          <li><button type="button" id="footer-wa-btn" class="hover:text-primary transition-colors text-left">Warranty Check &amp; RMA Assistance</button></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-space-md">
+        <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Contact &amp; Clinic Hours</h4>
+        <div class="flex flex-col gap-space-sm font-body-sm text-body-sm">
+          <div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-outline mt-0.5 text-[18px]">location_on</span><span>37 No. Chunuri Para Street, Santipur, Nadia, West Bengal - 741404 (Opposite of Pradip Hardware)</span></div>
+          <a href="tel:+917865887150" class="flex items-center gap-space-xs hover:text-primary transition-colors"><span class="material-symbols-outlined text-outline text-[18px]">call</span><span>+91 7865887150</span></a>
+          <a href="mailto:care@computerclinicsantipur.in" class="flex items-center gap-space-xs hover:text-primary transition-colors"><span class="material-symbols-outlined text-outline text-[18px]">mail</span><span>care@computerclinicsantipur.in</span></a>
+          <div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-outline text-[18px]">schedule</span><span>Open Everyday: 10:00 AM - 9:00 PM</span></div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-space-md">
+        <h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Trust &amp; Certifications</h4>
+        <div class="grid grid-cols-1 gap-space-sm">
+          <div class="p-space-sm rounded-xl bg-surface-container flex items-center gap-space-sm">
+            <span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+            <div><span class="font-label-md text-label-md text-on-surface block">100% Genuine Parts</span><span class="font-body-sm text-body-sm text-outline">Factory sealed components</span></div>
+          </div>
+          <div class="p-space-sm rounded-xl bg-surface-container flex items-center gap-space-sm">
+            <span class="material-symbols-outlined text-secondary text-[24px]">workspace_premium</span>
+            <div><span class="font-label-md text-label-md text-on-surface block">Verified Repair Center</span><span class="font-body-sm text-body-sm text-outline">Certified level-4 tech lab</span></div>
+          </div>
+          <div class="p-space-sm rounded-xl bg-surface-container flex items-center gap-space-sm">
+            <span class="material-symbols-outlined text-primary text-[24px]">local_shipping</span>
+            <div><span class="font-label-md text-label-md text-on-surface block">Fast Nadia Delivery</span><span class="font-body-sm text-body-sm text-outline">Same-day in-store pickup</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full px-margin lg:px-margin-desktop pt-space-lg border-t border-outline-variant/25 flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-outline">
+      <p>© 2026 Computer Clinic (Santipur, Nadia). All rights reserved.</p>
+      <span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Accepted Modes: UPI (GPay, PhonePe), NetBanking, Debit/Credit Cards &amp; Cash on Delivery</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Action Button -->
+  <button id="floating-wa-btn" type="button" title="WhatsApp Quick Order &amp; Support" class="wa-float-btn fixed bottom-5 right-5 z-40 h-14 px-4 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-xl flex items-center gap-2 transition-all hover:scale-105 active:scale-95 group">
+    <span class="material-symbols-outlined text-[26px]">chat</span>
+    <span class="hidden sm:inline font-label-md font-bold pr-1">WhatsApp Us</span>
+    <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-secondary-container animate-ping"></span>
+    <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-secondary-container border-2 border-white"></span>
+  </button>
+
+  <!-- Toast Stack -->
+  <div id="toast-container" class="fixed bottom-24 right-5 z-[80] flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div id="cart-drawer" class="fixed inset-0 z-[60] hidden" aria-hidden="true">
+    <div data-close-drawer="cart-drawer" class="drawer-backdrop fixed inset-0 bg-[#0A1128]/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <aside class="drawer-panel fixed right-0 top-0 h-full w-full max-w-md bg-surface-container-lowest shadow-2xl flex flex-col translate-x-full transition-transform duration-300">
+      <div class="p-space-lg border-b border-outline-variant/25 flex items-center justify-between bg-surface-container-low">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary">shopping_cart</span>
+          <h3 class="font-headline-md text-headline-md text-on-surface font-bold">Your Hardware Cart</h3>
+          <span id="drawer-cart-badge" class="bg-primary text-white text-label-sm px-2 py-0.5 rounded-full">0</span>
+        </div>
+        <button type="button" data-close-drawer="cart-drawer" class="p-1.5 rounded-lg hover:bg-surface-container-high text-on-surface-variant transition-colors">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <div id="cart-items-list" class="flex-1 overflow-y-auto p-space-md flex flex-col gap-space-sm"></div>
+
+      <div id="cart-footer" class="p-space-lg border-t border-outline-variant/25 bg-surface-container-low/60 flex flex-col gap-space-sm">
+        <div class="flex items-center justify-between text-body-sm text-emerald-700 bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">
+          <span class="flex items-center gap-1 font-semibold"><span class="material-symbols-outlined text-[16px]">savings</span> Total MRP Savings</span>
+          <span id="cart-total-savings" class="font-bold">₹0</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-label-lg text-on-surface-variant">Subtotal</span>
+          <span id="cart-subtotal" class="font-headline-lg text-on-surface font-extrabold">₹0</span>
+        </div>
+        <div class="grid grid-cols-2 gap-2 text-label-sm" id="cart-fulfillment-toggle">
+          <button type="button" data-fulfillment="Store Pickup (Santipur)" class="fulfillment-btn bg-primary text-white py-2 rounded-lg font-bold transition-all">Store Pickup (Free)</button>
+          <button type="button" data-fulfillment="Nadia Home Delivery" class="fulfillment-btn bg-surface-container text-on-surface-variant py-2 rounded-lg font-semibold transition-all">Nadia Delivery</button>
+        </div>
+        <a id="cart-whatsapp-checkout" href="#" target="_blank" rel="noopener" class="btn-shine w-full bg-[#25D366] hover:bg-[#1ebe5d] text-white py-3 rounded-xl font-label-lg flex items-center justify-center gap-2 shadow-md transition-all">
+          <span class="material-symbols-outlined text-[20px]">chat</span> Order Now on WhatsApp
+        </a>
+        <button id="cart-clear-btn" type="button" class="text-label-md text-outline hover:text-error transition-colors text-center py-1">Clear Cart</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Slide-Over Wishlist Drawer -->
+  <div id="wishlist-drawer" class="fixed inset-0 z-[60] hidden" aria-hidden="true">
+    <div data-close-drawer="wishlist-drawer" class="drawer-backdrop fixed inset-0 bg-[#0A1128]/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <aside class="drawer-panel fixed right-0 top-0 h-full w-full max-w-md bg-surface-container-lowest shadow-2xl flex flex-col translate-x-full transition-transform duration-300">
+      <div class="p-space-lg border-b border-outline-variant/25 flex items-center justify-between bg-surface-container-low">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-error">favorite</span>
+          <h3 class="font-headline-md text-headline-md text-on-surface font-bold">Saved Hardware</h3>
+        </div>
+        <button type="button" data-close-drawer="wishlist-drawer" class="p-1.5 rounded-lg hover:bg-surface-container-high text-on-surface-variant transition-colors">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div id="wishlist-items-list" class="flex-1 overflow-y-auto p-space-md flex flex-col gap-space-sm"></div>
+    </aside>
+  </div>
+
+  <!-- Product Quick-View Modal -->
+  <div id="quickview-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" aria-hidden="true">
+    <div data-close-modal="quickview-modal" class="modal-backdrop fixed inset-0 bg-[#0A1128]/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <div class="modal-card relative z-10 bg-surface-container-lowest rounded-3xl max-w-2xl w-full p-space-lg lg:p-space-xl shadow-2xl border border-outline-variant/30 scale-95 opacity-0 transition-all duration-300">
+      <button type="button" data-close-modal="quickview-modal" class="absolute top-4 right-4 p-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant transition-colors">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <div id="quickview-content"></div>
+    </div>
+  </div>
+
+  <!-- Custom PC Builder Modal -->
+  <div id="pc-builder-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" aria-hidden="true">
+    <div data-close-modal="pc-builder-modal" class="modal-backdrop fixed inset-0 bg-[#0A1128]/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <div class="modal-card relative z-10 bg-surface-container-lowest rounded-3xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-outline-variant/30 scale-95 opacity-0 transition-all duration-300 overflow-hidden">
+      <div class="p-space-lg bg-gradient-to-r from-inverse-surface to-primary text-white flex items-center justify-between">
+        <div>
+          <span class="text-label-sm uppercase tracking-wider text-secondary-fixed font-bold">Santipur Clinic Configurator</span>
+          <h3 class="font-headline-lg font-bold">Custom PC Builder (₹500 Flash Discount Included)</h3>
+        </div>
+        <button type="button" data-close-modal="pc-builder-modal" class="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <div id="pc-builder-body" class="p-space-lg overflow-y-auto flex-1 flex flex-col gap-space-md"></div>
+      <div class="p-space-lg bg-surface-container-low border-t border-outline-variant/25 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="text-body-sm text-outline block">Estimated Build Total (Free Assembly &amp; Thermal Tuning)</span>
+          <span id="pc-builder-total" class="font-headline-xl text-primary font-extrabold">₹0</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a id="pc-builder-wa" href="#" target="_blank" rel="noopener" class="bg-[#25D366] hover:bg-[#1ebe5d] text-white px-4 py-2.5 rounded-xl font-label-md flex items-center gap-1.5 transition-all">
+            <span class="material-symbols-outlined text-[18px]">chat</span> Quote on WhatsApp
+          </a>
+          <button id="pc-builder-add-all" type="button" class="btn-shine bg-primary hover:bg-primary-container text-white px-5 py-2.5 rounded-xl font-label-md flex items-center gap-1.5 transition-all shadow-sm">
+            <span class="material-symbols-outlined text-[18px]">add_shopping_cart</span> Add Build to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Quick Order Modal -->
+  <div id="wa-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4" aria-hidden="true">
+    <div data-close-modal="wa-modal" class="modal-backdrop fixed inset-0 bg-[#0A1128]/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+    <div class="modal-card relative z-10 bg-surface-container-lowest rounded-3xl max-w-md w-full p-space-lg shadow-2xl border border-outline-variant/30 scale-95 opacity-0 transition-all duration-300">
+      <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-2">
+          <span class="w-9 h-9 rounded-xl bg-[#25D366]/15 text-[#1ebe5d] flex items-center justify-center">
+            <span class="material-symbols-outlined">chat</span>
+          </span>
+          <div>
+            <h3 class="font-headline-sm font-bold text-on-surface">WhatsApp Quick Order</h3>
+            <p class="font-body-sm text-outline">Direct line to Santipur Clinic (+91 7865887150)</p>
+          </div>
+        </div>
+        <button type="button" data-close-modal="wa-modal" class="p-1.5 rounded-lg hover:bg-surface-container-low text-outline">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <form id="wa-quick-form" class="flex flex-col gap-3">
+        <div>
+          <label class="block font-label-sm text-on-surface mb-1">Inquiry Type</label>
+          <select id="wa-inquiry-type" class="w-full bg-surface-container-low rounded-xl px-3 py-2 font-body-sm text-on-surface focus:outline-none">
+            <option>Part Price &amp; Stock Check</option>
+            <option>Custom Gaming PC Quote</option>
+            <option>Urgent Laptop / PC Repair</option>
+            <option>Warranty &amp; RMA Assistance</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-label-sm text-on-surface mb-1">Part Name or Issue Details</label>
+          <textarea id="wa-inquiry-msg" rows="3" class="w-full bg-surface-container-low rounded-xl px-3 py-2 font-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="e.g. Need RTX 4060 + Ryzen 5 5600X quote or laptop screen check..." required></textarea>
+        </div>
+        <button type="submit" class="btn-shine w-full bg-[#25D366] hover:bg-[#1ebe5d] text-white py-3 rounded-xl font-label-lg flex items-center justify-center gap-2 shadow-md transition-all">
+          <span class="material-symbols-outlined text-[20px]">send</span> Open WhatsApp Chat
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
